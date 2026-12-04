@@ -1,0 +1,11 @@
+Data Collections
+================
+
+.. toctree::
+    :maxdepth: 1
+    :titlesonly:
+
+    ./Collection_Beta
+    ./Collection_Alpha
+    ./non-Brazilian_image_data_cube
+    ./Field_campaigns
